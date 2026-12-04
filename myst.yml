@@ -1,0 +1,11 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 64afe9a2-54dc-4a21-b14d-6b814775963a
+  title: Computing in Context Portfolio
+  toc:
+    - file: index.md
+    - file: Project2.ipynb
+
+site:
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
