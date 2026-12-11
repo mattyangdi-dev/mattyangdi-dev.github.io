@@ -5,7 +5,9 @@ project:
   title: Computing in Context Portfolio
   toc:
     - file: index.md
+    - file: Project1.ipynb
     - file: Project2.ipynb
+    - file: Project3.ipynb
 
 site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
